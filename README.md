@@ -45,41 +45,40 @@ My goal is to become a well-rounded software developer with strong programming f
 
 **Programming Languages**
 
-
-
-
-
-
-
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
 **Frontend Development**
 
-
-
-
-
-
-
-
-
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
 **Backend & Databases**
 
-
-
-
-
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 **Tools & Platforms**
 
-
-
-
-
-
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
 
 ---
-
 ## 🚀 Featured Projects
 
 | Project                                                    | Description                                                                                             | Technologies                |
@@ -90,23 +89,6 @@ My goal is to become a well-rounded software developer with strong programming f
 | [Whack-a-Mole](https://kpsreedhar.github.io/Whack-a-Mole/) | Interactive browser-based arcade game.                                                                  | HTML · CSS · JavaScript     |
 | [Portfolio](https://kpsreedhar.github.io/Portfolio/)       | Personal portfolio showcasing my development projects and skills.                                       | HTML · CSS · JavaScript     |
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="[https://github-readme-stats.vercel.app/api?username=KPSreedhar&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=KPSreedhar\&show_icons=true\&theme=github_dark\&hide_border=true)" />
-
-<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KPSreedhar&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=KPSreedhar\&layout=compact\&theme=github_dark\&hide_border=true)" />
-
-<br>
-
-<img src="[https://streak-stats.demolab.com?user=KPSreedhar&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=KPSreedhar\&theme=github-dark-blue\&hide_border=true)" />
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 

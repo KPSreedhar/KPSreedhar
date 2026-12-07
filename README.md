@@ -6,11 +6,21 @@
 
 Building responsive web applications and turning ideas into practical digital solutions.
 
-📍 India  |  🎓 BCA Graduate (2023–2026)  |  💼 IT Support Experience
+📍 India &nbsp;|&nbsp; 🎓 BCA Graduate (2023–2026) &nbsp;|&nbsp; 💼 IT Support Experience
 
 <br>
 
-<a href="[https://www.linkedin.com/in/sreedhar-kp](https://www.linkedin.com/in/sreedhar-kp)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://kpsreedhar.github.io/Portfolio/](https://kpsreedhar.github.io/Portfolio/)">  <img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a> \<a href="mailto\:sreedharkp2006\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="https://www.linkedin.com/in/sreedhar-kp">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+&nbsp;
+<a href="https://kpsreedhar.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+&nbsp;
+<a href="mailto:sreedharkp2006@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
 
 </div>
 

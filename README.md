@@ -71,19 +71,19 @@ I'm a **Web Developer & Designer** who builds clean, user-friendly products — 
 | 🎮 *[Maze Master](https://mazemasterv2.netlify.app/)* | *A fun and interactive browser-based Maze Escape game with difficulty levels* | *React · React Router · Vite* |
 
 
----
+//---
 
-## 📊 GitHub Stats
+//## 📊 GitHub Stats
 
-<div align="center">
+//<div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=KPSreedhar&theme=tokyonight&hide_border=true)
-&nbsp;&nbsp;
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KPSreedhar&layout=compact&theme=tokyonight&hide_border=true)
+//![GitHub Streak](https://streak-stats.demolab.com?user=KPSreedhar&theme=tokyonight&hide_border=true)
+//&nbsp;&nbsp;
+//![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KPSreedhar&layout=compact&theme=tokyonight&hide_border=true)
 
-</div>
+//</div>
 
----
+//---
 
 ## 🤝 Let's Connect 
 

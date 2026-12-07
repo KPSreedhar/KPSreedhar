@@ -116,10 +116,20 @@ I'm open to **entry-level opportunities in Web Development and Software Engineer
 
 <br>
 
-<a href="[https://www.linkedin.com/in/sreedhar-kp](https://www.linkedin.com/in/sreedhar-kp)">   \<img src="[https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:sreedharkp2006\@gmail.com">   \<img src="[https://img.shields.io/badge/Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Get_in_Touch-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="https://www.linkedin.com/in/sreedhar-kp">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+&nbsp;
+<a href="https://kpsreedhar.github.io/Portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+&nbsp;
+<a href="mailto:sreedharkp2006@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
 
 <br><br>
 
 *Building. Learning. Improving.*
 
-\</div>
+</div>
